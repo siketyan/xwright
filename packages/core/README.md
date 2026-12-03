@@ -14,10 +14,10 @@ An adapter depends on this package instead of `xwright`, so that it does not nee
 import { defineAdapter } from "@xwright/core";
 
 export const band = defineAdapter<{ address: string }, BandHandle>({
-  name: "my-band",
-  create: ({ options, trace }) => new BandHandle(options.address, trace),
-  beforeEach: (band) => band.reset(),
-  dispose: (band) => band.close(),
+	name: "my-band",
+	create: ({ options, trace }) => new BandHandle(options.address, trace),
+	beforeEach: (band) => band.reset(),
+	dispose: (band) => band.close(),
 });
 ```
 
