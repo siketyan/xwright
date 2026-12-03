@@ -22,9 +22,9 @@
 		"dist"
 	],
 	"dependencies": {
-		"@mobilewright/driver-mobilecli": "0.0.72",
+		"@mobilewright/driver-mobilecli": "1.0.0",
 		"@xwright/core": "workspace:^",
-		"mobilewright": "0.0.72",
+		"mobilewright": "1.0.0",
 		"playwright": "1.63.0"
 	},
 	"devDependencies": {
