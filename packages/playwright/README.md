@@ -19,12 +19,17 @@ import { playwright } from "@xwright/playwright";
 import { defineConfig } from "xwright";
 
 export default defineConfig({
-  projects: [
-    {
-      name: "web",
-      devices: { web: { adapter: playwright({ baseURL: "http://localhost:3000" }), trace: "retain-on-failure" } },
-    },
-  ],
+	projects: [
+		{
+			name: "web",
+			devices: {
+				web: {
+					adapter: playwright({ baseURL: "http://localhost:3000" }),
+					trace: "retain-on-failure",
+				},
+			},
+		},
+	],
 });
 ```
 
@@ -34,16 +39,16 @@ import type { PlaywrightHandle } from "@xwright/playwright";
 import { test, use } from "xwright";
 
 declare module "xwright" {
-  interface Devices {
-    web: PlaywrightHandle;
-  }
+	interface Devices {
+		web: PlaywrightHandle;
+	}
 }
 
 const web = use("web");
 
 test("signs up", async () => {
-  await web.page.goto("/signup");
-  await web.expect(web.page.getByRole("heading")).toHaveText("Sign up");
+	await web.page.goto("/signup");
+	await web.expect(web.page.getByRole("heading")).toHaveText("Sign up");
 });
 ```
 

@@ -24,14 +24,14 @@ fake washer runs it, and the dashboard on the web follows.
 
 ## Packages
 
-| Package | Description |
-| --- | --- |
-| [`xwright`](./packages/xwright) | The CLI, the runner, `use()` and `step()` |
-| [`@xwright/core`](./packages/core) | The SDK to write adapters |
-| [`@xwright/playwright`](./packages/playwright) | The official adapter for the web, built on Playwright |
+| Package                                            | Description                                                     |
+| -------------------------------------------------- | --------------------------------------------------------------- |
+| [`xwright`](./packages/xwright)                    | The CLI, the runner, `use()` and `step()`                       |
+| [`@xwright/core`](./packages/core)                 | The SDK to write adapters                                       |
+| [`@xwright/playwright`](./packages/playwright)     | The official adapter for the web, built on Playwright           |
 | [`@xwright/mobilewright`](./packages/mobilewright) | The official adapter for iOS and Android, built on Mobilewright |
-| [`@xwright/appium`](./packages/appium) | The official adapter for Appium, built on WebdriverIO |
-| [`@xwright/ui`](./packages/ui) | The UI that shows the traces |
+| [`@xwright/appium`](./packages/appium)             | The official adapter for Appium, built on WebdriverIO           |
+| [`@xwright/ui`](./packages/ui)                     | The UI that shows the traces                                    |
 
 ## Installation
 
@@ -64,16 +64,21 @@ import { playwright } from "@xwright/playwright";
 import { defineConfig } from "xwright";
 
 export default defineConfig({
-  testDir: "tests",
-  projects: [
-    {
-      name: "android",
-      devices: {
-        web: { adapter: playwright({ baseURL: "http://localhost:3000" }) },
-        phone: { adapter: mobilewright({ platform: "android", bundleId: "com.example.app" }) },
-      },
-    },
-  ],
+	testDir: "tests",
+	projects: [
+		{
+			name: "android",
+			devices: {
+				web: { adapter: playwright({ baseURL: "http://localhost:3000" }) },
+				phone: {
+					adapter: mobilewright({
+						platform: "android",
+						bundleId: "com.example.app",
+					}),
+				},
+			},
+		},
+	],
 });
 ```
 
@@ -85,22 +90,22 @@ import type { PlaywrightHandle } from "@xwright/playwright";
 import { step, test, use } from "xwright";
 
 declare module "xwright" {
-  interface Devices {
-    web: PlaywrightHandle;
-    phone: MobilewrightHandle;
-  }
+	interface Devices {
+		web: PlaywrightHandle;
+		phone: MobilewrightHandle;
+	}
 }
 
 const web = use("web");
 const phone = use("phone");
 
 test("signs in on the phone after signing up on the web", async () => {
-  await step("sign up on the web", async () => {
-    await web.page.goto("/signup");
-    await web.page.getByRole("button", { name: "Sign up" }).click();
-  });
-  await phone.screen.getByRole("button", { name: "Sign in" }).tap();
-  await phone.expect(phone.screen.getByText("Welcome")).toBeVisible();
+	await step("sign up on the web", async () => {
+		await web.page.goto("/signup");
+		await web.page.getByRole("button", { name: "Sign up" }).click();
+	});
+	await phone.screen.getByRole("button", { name: "Sign in" }).tap();
+	await phone.expect(phone.screen.getByText("Welcome")).toBeVisible();
 });
 ```
 
@@ -119,9 +124,9 @@ the errors after it. Statuses and errors are colored on a terminal and on GitHub
 
 ```ts
 export default defineConfig({
-  reporter: [["tree"]],
-  // Or, to show every call and assertion:
-  // reporter: [["tree", { showActions: true }]],
+	reporter: [["tree"]],
+	// Or, to show every call and assertion:
+	// reporter: [["tree", { showActions: true }]],
 });
 ```
 
@@ -159,7 +164,7 @@ of `Authorization`, `Proxy-Authorization`, `Cookie` and `Set-Cookie` headers are
 
 ```ts
 export default defineConfig({
-  redact: { secrets: [process.env.ADMIN_PASSWORD], headers: ["x-api-key"] },
+	redact: { secrets: [process.env.ADMIN_PASSWORD], headers: ["x-api-key"] },
 });
 ```
 
@@ -235,13 +240,13 @@ run, in the runner, and the value `createOnce` returns reaches every worker as `
 import { defineAdapter } from "@xwright/core";
 
 export const band = defineAdapter<{ address: string }, BandHandle>({
-  name: "my-band",
-  create: ({ options }) => new BandHandle(options.address),  // once per worker; what the handle points to
-  beforeAll: (band) => band.connect(),  // for each file
-  beforeEach: (band) => band.reset(),  // for each test
-  onFailure: (band, { testInfo }) => band.dumpLogs(testInfo),  // when a test failed
-  afterAll: (band) => band.disconnect(),
-  dispose: (band) => band.close(),
+	name: "my-band",
+	create: ({ options }) => new BandHandle(options.address), // once per worker; what the handle points to
+	beforeAll: (band) => band.connect(), // for each file
+	beforeEach: (band) => band.reset(), // for each test
+	onFailure: (band, { testInfo }) => band.dumpLogs(testInfo), // when a test failed
+	afterAll: (band) => band.disconnect(),
+	dispose: (band) => band.close(),
 });
 ```
 

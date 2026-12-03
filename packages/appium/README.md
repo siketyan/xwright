@@ -17,24 +17,24 @@ import { appium } from "@xwright/appium";
 import { defineConfig } from "xwright";
 
 export default defineConfig({
-  projects: [
-    {
-      name: "android",
-      devices: {
-        phone: {
-          adapter: appium({
-            capabilities: {
-              platformName: "Android",
-              "appium:automationName": "UiAutomator2",
-              "appium:app": "app.apk",
-            },
-            appId: "com.example.app",
-          }),
-          trace: "retain-on-failure",
-        },
-      },
-    },
-  ],
+	projects: [
+		{
+			name: "android",
+			devices: {
+				phone: {
+					adapter: appium({
+						capabilities: {
+							platformName: "Android",
+							"appium:automationName": "UiAutomator2",
+							"appium:app": "app.apk",
+						},
+						appId: "com.example.app",
+					}),
+					trace: "retain-on-failure",
+				},
+			},
+		},
+	],
 });
 ```
 
@@ -44,16 +44,16 @@ import type { AppiumHandle } from "@xwright/appium";
 import { test, use } from "xwright";
 
 declare module "xwright" {
-  interface Devices {
-    phone: AppiumHandle;
-  }
+	interface Devices {
+		phone: AppiumHandle;
+	}
 }
 
 const phone = use("phone");
 
 test("signs in", async () => {
-  await phone.driver.$("~Sign in").click();
-  await phone.expect(phone.driver.$("~Welcome")).toBeDisplayed();
+	await phone.driver.$("~Sign in").click();
+	await phone.expect(phone.driver.$("~Welcome")).toBeDisplayed();
 });
 ```
 
