@@ -1,5 +1,13 @@
 # @xwright/mobilewright
 
+## 0.3.2
+
+### Patch Changes
+
+- [#104](https://github.com/siketyan/xwright/pull/104) [`402b685`](https://github.com/siketyan/xwright/commit/402b685323cf766371d69273e4212bbb3e911b66) Thanks [@siketyan](https://github.com/siketyan)! - Update Mobilewright to 1.0.0
+
+- [#98](https://github.com/siketyan/xwright/pull/98) [`07d20b4`](https://github.com/siketyan/xwright/commit/07d20b48e1b6f10e736ffdd8a0d39abe2301da22) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update Playwright to 1.65.1
+
 ## 0.3.1
 
 ### Patch Changes

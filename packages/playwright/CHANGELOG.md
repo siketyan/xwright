@@ -1,5 +1,11 @@
 # @xwright/playwright
 
+## 0.2.1
+
+### Patch Changes
+
+- [#98](https://github.com/siketyan/xwright/pull/98) [`07d20b4`](https://github.com/siketyan/xwright/commit/07d20b48e1b6f10e736ffdd8a0d39abe2301da22) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update Playwright to 1.65.1
+
 ## 0.2.0
 
 ### Minor Changes

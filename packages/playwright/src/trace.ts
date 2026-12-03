@@ -9,7 +9,8 @@ interface ApiCallData {
 	title?: string;
 	frames: StackFrame[];
 	error?: unknown;
-	stepId?: string;
+	/** The ID of the call, which Playwright sends to its server and puts on its own trace events of the call. */
+	callId?: string;
 }
 
 interface ApiCallChannel {
@@ -39,8 +40,8 @@ const instrumentation = (
  * Records every call of Playwright's API as an action on the track.
  *
  * The action is started in the async context of the caller, so it becomes a child of the step that made the call.
- * Its call ID is given to Playwright as the step ID, which Playwright puts on its own trace events of the call, so
- * that the logs and snapshots of the call can be put under the action.
+ * Its call ID is given to Playwright as the ID of the call, which Playwright puts on its own trace events of the
+ * call, so that the logs and snapshots of the call are under the action.
  */
 export class ApiCallRecorder {
 	private readonly trace: Tracer;
@@ -59,7 +60,7 @@ export class ApiCallRecorder {
 				stack: data.frames,
 			});
 			this.spans.set(data, span);
-			data.stepId = span.callId;
+			data.callId = span.callId;
 		},
 		onApiCallEnd: (data) => {
 			const span = this.spans.get(data);
@@ -75,7 +76,7 @@ export class ApiCallRecorder {
 
 	/**
 	 * Starts listening, after the listeners already there. Playwright Test adds its listener for every test and hook,
-	 * and sets the step ID of the call to its own step, so call this at the start of each of them to set it last.
+	 * and sets the ID of the call to its own step, so call this at the start of each of them to set it last.
 	 */
 	attach(): void {
 		instrumentation.removeListener(this.listener);
@@ -110,8 +111,11 @@ export class LiveTraceConverter {
 	private readonly tracesDir: string;
 	private readonly name: string;
 	private readonly files: TailedFile[];
-	/** The call IDs of Playwright's trace, mapped to the actions of the track by the step IDs. */
-	private readonly calls = new Map<string, string>();
+	/**
+	 * The call IDs of Playwright's trace that were given by the client. They are the IDs of the actions of the track;
+	 * the calls Playwright numbers itself are not on the track.
+	 */
+	private readonly calls = new Set<string>();
 	/** The difference to add to Playwright's monotonic times to make them the host's. */
 	private clockOffset = 0;
 	private timer: NodeJS.Timeout | undefined;
@@ -163,8 +167,8 @@ export class LiveTraceConverter {
 				return;
 			}
 			case "before":
-				if (typeof event.stepId === "string") {
-					this.calls.set(event.callId as string, event.stepId);
+				if (typeof event.callId === "string") {
+					this.calls.add(event.callId);
 				}
 				return;
 			case "log": {
@@ -279,7 +283,9 @@ export class LiveTraceConverter {
 	}
 
 	private call(callId: unknown): string | undefined {
-		return typeof callId === "string" ? this.calls.get(callId) : undefined;
+		return typeof callId === "string" && this.calls.has(callId)
+			? callId
+			: undefined;
 	}
 
 	private time(time: unknown): number {

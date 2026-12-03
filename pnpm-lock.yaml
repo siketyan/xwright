@@ -182,8 +182,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vitest:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
 
   examples/laundry:
     dependencies:
@@ -209,8 +209,8 @@ importers:
         specifier: ~58.0.12
         version: 58.0.12(expo@58.0.23(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2))
       expo-status-bar:
-        specifier: ~58.0.3
-        version: 58.0.3(expo@58.0.23(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
+        specifier: ~58.0.5
+        version: 58.0.5(expo@58.0.23(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -278,23 +278,23 @@ importers:
   packages/core:
     devDependencies:
       playwright:
-        specifier: 1.63.0
-        version: 1.63.0
+        specifier: 1.65.1
+        version: 1.65.1
 
   packages/mobilewright:
     dependencies:
       '@mobilewright/driver-mobilecli':
-        specifier: 0.0.69
-        version: 0.0.69(supports-color@8.1.1)
+        specifier: 1.0.0
+        version: 1.0.0(supports-color@8.1.1)
       '@xwright/core':
         specifier: workspace:^
         version: link:../core
       mobilewright:
-        specifier: 0.0.69
-        version: 0.0.69(supports-color@8.1.1)
+        specifier: 1.0.0
+        version: 1.0.0(playwright@1.65.1)(supports-color@8.1.1)
       playwright:
-        specifier: 1.63.0
-        version: 1.63.0
+        specifier: 1.65.1
+        version: 1.65.1
     devDependencies:
       xwright:
         specifier: workspace:*
@@ -306,8 +306,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       playwright:
-        specifier: 1.63.0
-        version: 1.63.0
+        specifier: 1.65.1
+        version: 1.65.1
     devDependencies:
       xwright:
         specifier: workspace:*
@@ -323,7 +323,7 @@ importers:
         version: 19.3.0(@types/react@19.3.0)
       '@vitejs/plugin-react':
         specifier: ^6.3.0
-        version: 6.3.0(babel-plugin-react-compiler@1.0.0)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        version: 6.3.0(babel-plugin-react-compiler@1.0.0)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -332,7 +332,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       vite:
         specifier: ^8.3.8
-        version: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
+        version: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
 
   packages/xwright:
     dependencies:
@@ -343,8 +343,8 @@ importers:
         specifier: workspace:*
         version: link:../ui
       playwright:
-        specifier: 1.63.0
-        version: 1.63.0
+        specifier: 1.65.1
+        version: 1.65.1
 
 packages:
 
@@ -1287,54 +1287,54 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@mobilenext/mobilecli-darwin-amd64@1.0.23':
-    resolution: {integrity: sha512-XZP1oyxYPIe5nS1T0xjpdKIrTHBjvHeN+WwslWlQAdZRgWuVt4QDHVbmAOrs8EN0YrcPLbNzsmRYH/hSrC5/Sw==}
+  '@mobilenext/mobilecli-darwin-amd64@1.0.25':
+    resolution: {integrity: sha512-zNMRi2DLJIs1IXmg8kwKpIsqqXEw039bIq5EJxvyKSs7Wp2K2dqBVogguOinkOXAmkTkJrhI9VMjpsNJwPzRMQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@mobilenext/mobilecli-darwin-arm64@1.0.23':
-    resolution: {integrity: sha512-3IlJfFqD+xEdWjCof9UrTIsPJiWSMd3A1Kf6UmO+EuTY61Chd1aw1eI4bSgtRCWjM65Qo8sNPh0QBQUKNcI7Ag==}
+  '@mobilenext/mobilecli-darwin-arm64@1.0.25':
+    resolution: {integrity: sha512-np6PE5+b45zcgR54wwzRuWtZ7qDQ2b0V/MnHCNSxiLcTqiopPFd9dB4c+hq7iTr3Wr8bF7a3Gnazt4lw+FKM5Q==}
     cpu: [arm64]
     os: [darwin]
 
-  '@mobilenext/mobilecli-linux-amd64@1.0.23':
-    resolution: {integrity: sha512-nIwtx1v1cDLXXsUHX2KzJiUY1f5vd0b/Pzt9wIcKucREUEDX9fBfadXLhB3gF37lAMvd/+fzZ19+v7kCPUZQ+w==}
+  '@mobilenext/mobilecli-linux-amd64@1.0.25':
+    resolution: {integrity: sha512-buRvqMAcap8rMLTq41hLOagcPAo3PnugwUSwX6YIsCyFOsBr0QCF6LslEbGNTBSxiI4agvK0H7HjfLVwt48CDQ==}
     cpu: [x64]
     os: [linux, android]
 
-  '@mobilenext/mobilecli-linux-arm64@1.0.23':
-    resolution: {integrity: sha512-aAyGT0/94UAs7rRC30vzpfLruVtpqYYVc/kwoNyez1mxrXGc8Wir5tWGCkiv42A1dc9QvN4gw6IgEJrY2s9hgQ==}
+  '@mobilenext/mobilecli-linux-arm64@1.0.25':
+    resolution: {integrity: sha512-dUo9PCtUV+BG9+xR1iCPbeMH25Ler8KivDvjAN5lRjuaptZxPZx0T8nKsBIecHQBgyuDNkosDJb+mqt+wFxHxg==}
     cpu: [arm64]
     os: [linux, android]
 
-  '@mobilenext/mobilecli-windows-amd64@1.0.23':
-    resolution: {integrity: sha512-n1PbH/1t58UZ+raMrk+BhUIbVbRqVuGCe/ALtltwHsL2TqsdK44JtnyqtFQaOAze07/s0ykhsX5sTIV1BhX4UA==}
+  '@mobilenext/mobilecli-windows-amd64@1.0.25':
+    resolution: {integrity: sha512-VSiz6J2i8dDdiZZEMbhHGE9zw2q5LEBv2VX8RZ6+EMEGweUPLazP4Xge6+o3Wi/5c6r+UJt+AvJ+QK5c2eQjtQ==}
     cpu: [x64]
     os: [win32]
 
-  '@mobilenext/mobilecli-windows-arm64@1.0.23':
-    resolution: {integrity: sha512-sB7vRsc6jIazABxf6rB1z7YeNGm9WnRUEtiLRDNj9OdNXkYI22Ne37vkdpuRWbL5YsqYHs0tRnwEZC2iWEJVyQ==}
+  '@mobilenext/mobilecli-windows-arm64@1.0.25':
+    resolution: {integrity: sha512-g6j/2Ab0DPA5tyCdg2PKWc+4zr+6pBVfQzU/O/JysH/TUflcF8Sn4TvFkP3c9AWmX8qBY0PR84Fchl4f1LmJ4A==}
     cpu: [arm64]
     os: [win32]
 
-  '@mobilewright/core@0.0.69':
-    resolution: {integrity: sha512-xuTNapEsJyhFwTXV+df3ks13q1MREyxJ5aZplymvuOFlTamAzn4Wz8WeZm8kqVBeVHOcwLjnmSW2KYVhrRluDA==}
+  '@mobilewright/core@1.0.0':
+    resolution: {integrity: sha512-o/zkpMWm2X2ZDdffu49cE4MKpEUyMaKKL0XMzd/WowdkM3Dhf7H7q379NuEuZVsOba0cWDHmNx18m5XZaeHMAA==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/driver-mobilecli@0.0.69':
-    resolution: {integrity: sha512-q/SWQKKxG+EmX2dl9HY0aoIeTiDhBsqPKexf7889j/WbXC8Zou7UYWImkSAc9kNUAJF5sLLJUNZ75YK+WUIsSQ==}
+  '@mobilewright/driver-mobilecli@1.0.0':
+    resolution: {integrity: sha512-zjvy/7CT0rT8UkSJ/xgp2l/gM4fxH8PAj5wbx8vfmY17hYfWYRqXyBGoMdFkLE/K3QAytmoeIEK5oPYU1VAAiA==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/driver-mobilenext@0.0.69':
-    resolution: {integrity: sha512-7sD5FWQSBJ4k7Q8WRKInTBAiXbNWdyuCzaoKoin+7CGzj6UWI1Yiht3Q5hnWFu417wBq0WJ6vBizKjoUG4M/+g==}
+  '@mobilewright/driver-mobilenext@1.0.0':
+    resolution: {integrity: sha512-HkOh0FoYo2ibHdOXhDiEXY/FR7dT0rg87Y46/AMO/MTLUTZ2+/YcwfRqqd3ZvqMZ4yZPXOj2/hwt/o25QjQ8zw==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/inspector@0.0.69':
-    resolution: {integrity: sha512-ULpuB5dFQ5bixlfbpfXMWBIpVavDjAHDv7RG+Buh4r942BUyw9LqPSQIWbGCXY4S6ou1/pLq6YrHlUXtm/clIw==}
+  '@mobilewright/inspector@1.0.0':
+    resolution: {integrity: sha512-BXdN0mnlHt3qyGRQYTXmk6zGLsQCcG4aRLEd2S6dXKwUi9Gb8B719AVwdOzg1uA0tU2sAWJwnKpBE0rB8l2Qbw==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/protocol@0.0.69':
-    resolution: {integrity: sha512-a+wSztqDXfQxsCrUkFpTr/IB7EF9cr3bcqlUsbcuG8cVIyQAokQ0ANdWKBMajl2sbqka5D6bFawydl0x0tov+A==}
+  '@mobilewright/protocol@1.0.0':
+    resolution: {integrity: sha512-haCrrVWOCpZvJYQZDexm++CV4NcqyMYMXTfk0bA7E2+6sgnJ0jFsHCZPPjE6ypFnqM5NeypLPl7CTffXMQw4rA==}
     engines: {node: '>=22.12.0'}
 
   '@napi-rs/wasm-runtime@1.2.6':
@@ -1842,8 +1842,8 @@ packages:
       oxc-transform-react:
         optional: true
 
-  '@vitest/mocker@5.1.0':
-    resolution: {integrity: sha512-5umB9/jlWcqVS6fsrFmv5Gdnpu6wAUio/lEOwAmvB7v+lFo/IW2B9FhAD0p19GCULTgMzLCdUmuCDCnAzWgppQ==}
+  '@vitest/mocker@5.1.1':
+    resolution: {integrity: sha512-b2OgTB4+3ImWIVafXKazJXwLKwQxUNnix6b3xUvUTMh7RyXlrtzoxfZr8aEz9zkHOMAS4K5lu3TvFWoiVeVTQg==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -1859,8 +1859,8 @@ packages:
   '@vitest/snapshot@5.0.5':
     resolution: {integrity: sha512-dHyFElWMQy0wFBGrIaPPeUWfJFh+jAUrv46ImIJGd8CADdKV3mlrAu3FyD0wesdxELFCs9M807e040Kba/XKtA==}
 
-  '@vitest/spy@5.1.0':
-    resolution: {integrity: sha512-2DPO5OMHWKrBngC+fCmTQqemNF0gidRhp3lxbBmRhW+M1XJrfgPpqNqWVevXtn2f2ufD5ZaR1B6B641aAlcX5A==}
+  '@vitest/spy@5.1.1':
+    resolution: {integrity: sha512-6K8C6alQG1/Yc8/ZI22iJS7JEsxPdVzqtqDq+/xM4Z0mGVykemMVjLhqMy/q6/IHYG3kKD8hKSwRen/ZdyI9vQ==}
 
   '@vitest/utils@5.0.5':
     resolution: {integrity: sha512-/rBu7gzLDQI/SC79Tn98b5DwOgaHU/Gt4I9OVeP3YofzNaYtbImRCOJQmT1S6vOJg9gEIlWC+r3QxKkjuSa1nQ==}
@@ -2301,8 +2301,8 @@ packages:
     resolution: {integrity: sha512-IBWsY8xznyQrcHn8h4bC8/4ErNke5elzgG8GcqF4RFPw6aHkWWRc7Tgw6upjaTX/CT/yQgqYENkxYsTYN+hW2g==}
     engines: {node: '>=18'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   css-select@5.2.2:
@@ -2588,8 +2588,8 @@ packages:
     resolution: {integrity: sha512-6DBlSZwxk3J0y1j2s4XebAWNiwGaMp32NcWX7b2kJC2+EFf1g+pCcVmx8ylawt2tyLmbDHswm4MHOfrd4bqfvA==}
     engines: {node: ^22.13.0 || ^24.3.0 || ^26.0.0 || >=27.0.0}
 
-  expo-status-bar@58.0.3:
-    resolution: {integrity: sha512-+GMLHLA81LB+/m2DteQAN7kvH8unVj3zYGSj8D6Csf+mCrc4P6jJwaSbrz17qTizzEIJ5lv6SuU9Zfyy2vSNoQ==}
+  expo-status-bar@58.0.5:
+    resolution: {integrity: sha512-Lq1h7QpNY2FY7+Dyrn15atrFZs1Yd4IfMfhwyyWb3TqWc+vwtYZH54W9VhhjqXtgitXe+RVAX7YZoCekjbLmug==}
     peerDependencies:
       expo: '*'
       react: '*'
@@ -3105,6 +3105,9 @@ packages:
   magic-string@1.4.3:
     resolution: {integrity: sha512-z12OxmaPGE0F4xlpGdjuAUckipLpQlTAuAmyGhNoD7ODpYUzvDfvtxUbjM/jwznyP178oju/KDdyi220wNJ0RQ==}
 
+  magic-string@1.4.5:
+    resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
+
   makeerror@1.0.12:
     resolution: {integrity: sha512-JmqCvUhmt43madlpFzG4BQzG2Z3m6tvQDNKdClZnO3VbIudJYmxsT0FNJMeiB2+JTSlTQTSbU8QdesVmwJcmLg==}
 
@@ -3228,14 +3231,16 @@ packages:
   mitt@3.0.1:
     resolution: {integrity: sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==}
 
-  mobilecli@1.0.23:
-    resolution: {integrity: sha512-GD312puD7Vsfa/puwvYRF76+UdKgXYn+crxyCGkXwCjDVRw2rXKIIWBzdI+b6PKOg8BtWQw6BRgR7BMa3hMGLg==}
+  mobilecli@1.0.25:
+    resolution: {integrity: sha512-RvfTHOiuKCjnG94Lu7h9tJQ64ms0dqM2O2zfdVLp4klY65VJfERHAGSwK9FrbgsR1sBBsqCc98MieUzbXBDY4A==}
     hasBin: true
 
-  mobilewright@0.0.69:
-    resolution: {integrity: sha512-6I/y5tUnYbEBjgmbhon10A9B3p5cXLd6pgvs2eeLm/o6JOos190oPRvO6HcwiGcdpctABCM+k7WRqYygTuTBZw==}
+  mobilewright@1.0.0:
+    resolution: {integrity: sha512-l8RQJtrdmrqwMzvfV+2m/pCpvTl2mmPYpvuNtsYRXLDjaA/4VHKYTxC1xAJWo+hlJ9vllHdKKscqSJJrEc2Qtg==}
     engines: {node: '>=22.12.0'}
     hasBin: true
+    peerDependencies:
+      playwright: '>=1.63.0'
 
   modern-tar@0.8.6:
     resolution: {integrity: sha512-LYSks0tNVqbtez/9OB0YFP6qLRSqkdAxJWOQpVaR67lNTbj2zNLyYpowkRMia5lXLCZKzxwoxkxH2MbbBR2aEg==}
@@ -3288,8 +3293,8 @@ packages:
       sass:
         optional: true
 
-  node-forge@1.4.3:
-    resolution: {integrity: sha512-P6wzfh6t70avmV8FrVEAd/36sOPJQ+hkaJVX1Laap9J/77m7M0eyozDvc8SwnDf4P7MP94gwbAAo0rg3YVXT+g==}
+  node-forge@1.4.4:
+    resolution: {integrity: sha512-T6VRRpF3+czIGcXW/LOeoD7Ej28d8CF1UMEAbJyJRUtYMvyXAgxUPW2kbUibumvV9LiUQAznJOFyeYclzSJMMg==}
     engines: {node: '>= 6.13.0'}
 
   node-int64@0.4.0:
@@ -3419,13 +3424,13 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  playwright-core@1.63.0:
-    resolution: {integrity: sha512-rYCsBF/M5HjUch52bbtVONEFjv6Xu8sm8h72dNlR5bzIE1fvC/bxgspzkjSfU+MweEMmPM8KJebG6nnyxo5mCg==}
+  playwright-core@1.65.1:
+    resolution: {integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.63.0:
-    resolution: {integrity: sha512-+7ziBLidS4NaNCdt57SUDT+wYmmd5fmiQejUic/kb+YsYSCPyOOE9sebzMjNmQrsnNpDJqd4WHvV/8lfKfUDUg==}
+  playwright@1.65.1:
+    resolution: {integrity: sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -3869,8 +3874,8 @@ packages:
     resolution: {integrity: sha512-un0FmiRUQNr5PJqy9kP7c40F5BOfpGlYTrxonDChEZB7pzZxRNp/bt+ymiy9/npwXya9KH99nJ/GXFIiUkYGFQ==}
     engines: {node: '>=8'}
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -3880,8 +3885,8 @@ packages:
   throat@5.0.0:
     resolution: {integrity: sha512-fcwX4mndzpLQKBS1DVYhGAcYaYt7vsHNIvQV+WXMvnow5cgjPphq5CaayLaGsjRdSCKZFNGt7/GYAuXaNOiYCA==}
 
-  tinybench@6.2.2:
-    resolution: {integrity: sha512-nIZ2N2dFpjBsg2hgitKu7mA+FvsIJuGJOwysRngmVRRmWgR/UyPjwJj8c/fT/dhm8EkHnF5EOogRf+0Z2qrimA==}
+  tinybench@6.2.5:
+    resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
     engines: {node: '>=20.0.0'}
 
   tinyexec@1.3.1:
@@ -4047,20 +4052,20 @@ packages:
       yaml:
         optional: true
 
-  vitest@5.1.0:
-    resolution: {integrity: sha512-MzmNFnrwa8v8lF1bLxw3UJ4EREwVOVb75VqJZmUDRjJ6EluK/x9th7qTbaeDk41WxE1GxWqmTXcdsfobfH5sOA==}
+  vitest@5.1.1:
+    resolution: {integrity: sha512-trVmzUFOSraCZcI3uZIMD5FqBh4atFkC/XuJP/IU7qtyQay0FCs3Ia+0QiQ2JJwGyWG/xrcBoJNel2+O7kEZ0g==}
     engines: {node: ^22.12.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@edge-runtime/vm': '*'
       '@opentelemetry/api': ^1.9.0
       '@types/node': ^22.0.0 || >=24.0.0
-      '@vitest/browser-playwright': 5.1.0
-      '@vitest/browser-preview': 5.1.0
+      '@vitest/browser-playwright': 5.1.1
+      '@vitest/browser-preview': 5.1.1
       '@vitest/browser-webdriverio': ^5.0.0-beta.5 || >=5.0.0
-      '@vitest/coverage-istanbul': 5.1.0
-      '@vitest/coverage-v8': 5.1.0
-      '@vitest/ui': 5.1.0
+      '@vitest/coverage-istanbul': 5.1.1
+      '@vitest/coverage-v8': 5.1.1
+      '@vitest/ui': 5.1.1
       happy-dom: '*'
       jsdom: '*'
       vite: ^6.4.0 || ^7.0.0 || ^8.0.0
@@ -4923,7 +4928,7 @@ snapshots:
       glob: 13.0.6
       lan-network: 0.2.1
       multitars: 1.0.2
-      node-forge: 1.4.3
+      node-forge: 1.4.4
       npm-package-arg: 11.0.3
       ora: 3.4.0
       picomatch: 4.0.7
@@ -4958,7 +4963,7 @@ snapshots:
 
   '@expo/code-signing-certificates@0.0.7':
     dependencies:
-      node-forge: 1.4.3
+      node-forge: 1.4.4
 
   '@expo/config-plugins@58.0.12(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
@@ -5236,7 +5241,7 @@ snapshots:
 
   '@expo/spawn-async@1.8.0':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
 
   '@expo/sudo-prompt@9.3.2': {}
 
@@ -5440,46 +5445,45 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mobilenext/mobilecli-darwin-amd64@1.0.23':
+  '@mobilenext/mobilecli-darwin-amd64@1.0.25':
     optional: true
 
-  '@mobilenext/mobilecli-darwin-arm64@1.0.23':
+  '@mobilenext/mobilecli-darwin-arm64@1.0.25':
     optional: true
 
-  '@mobilenext/mobilecli-linux-amd64@1.0.23':
+  '@mobilenext/mobilecli-linux-amd64@1.0.25':
     optional: true
 
-  '@mobilenext/mobilecli-linux-arm64@1.0.23':
+  '@mobilenext/mobilecli-linux-arm64@1.0.25':
     optional: true
 
-  '@mobilenext/mobilecli-windows-amd64@1.0.23':
+  '@mobilenext/mobilecli-windows-amd64@1.0.25':
     optional: true
 
-  '@mobilenext/mobilecli-windows-arm64@1.0.23':
+  '@mobilenext/mobilecli-windows-arm64@1.0.25':
     optional: true
 
-  '@mobilewright/core@0.0.69(supports-color@8.1.1)':
+  '@mobilewright/core@1.0.0(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/protocol': 0.0.69
+      '@mobilewright/protocol': 1.0.0
       debug: 4.4.3(supports-color@8.1.1)
-      playwright-core: 1.63.0
     transitivePeerDependencies:
       - supports-color
 
-  '@mobilewright/driver-mobilecli@0.0.69(supports-color@8.1.1)':
+  '@mobilewright/driver-mobilecli@1.0.0(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/protocol': 0.0.69
+      '@mobilewright/protocol': 1.0.0
       debug: 4.4.3(supports-color@8.1.1)
-      mobilecli: 1.0.23
+      mobilecli: 1.0.25
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@mobilewright/driver-mobilenext@0.0.69(supports-color@8.1.1)':
+  '@mobilewright/driver-mobilenext@1.0.0(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/protocol': 0.0.69
+      '@mobilewright/protocol': 1.0.0
       debug: 4.4.3(supports-color@8.1.1)
       ws: 8.22.0
     transitivePeerDependencies:
@@ -5487,16 +5491,16 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@mobilewright/inspector@0.0.69(supports-color@8.1.1)':
+  '@mobilewright/inspector@1.0.0(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/core': 0.0.69(supports-color@8.1.1)
-      '@mobilewright/protocol': 0.0.69
+      '@mobilewright/core': 1.0.0(supports-color@8.1.1)
+      '@mobilewright/protocol': 1.0.0
       express: 5.3.0(supports-color@8.1.1)
       open: 10.2.0
     transitivePeerDependencies:
       - supports-color
 
-  '@mobilewright/protocol@0.0.69': {}
+  '@mobilewright/protocol@1.0.0': {}
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:
@@ -5608,7 +5612,7 @@ snapshots:
 
   '@react-native/debugger-shell@0.88.1(supports-color@8.1.1)':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@8.1.1)
       fb-dotslash: 0.5.8
     transitivePeerDependencies:
@@ -5828,21 +5832,21 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vitejs/plugin-react@6.3.0(babel-plugin-react-compiler@1.0.0)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@vitejs/plugin-react@6.3.0(babel-plugin-react-compiler@1.0.0)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
     optionalDependencies:
       babel-plugin-react-compiler: 1.0.0
 
-  '@vitest/mocker@5.1.0(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@vitest/mocker@5.1.1(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      '@vitest/spy': 5.1.0
+      '@vitest/spy': 5.1.1
       estree-walker: 3.0.3
-      magic-string: 1.4.3
+      magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
 
   '@vitest/pretty-format@5.0.5':
     dependencies:
@@ -5855,7 +5859,7 @@ snapshots:
       magic-string: 1.4.3
       pathe: 2.0.3
 
-  '@vitest/spy@5.1.0': {}
+  '@vitest/spy@5.1.1': {}
 
   '@vitest/utils@5.0.5':
     dependencies:
@@ -6352,7 +6356,7 @@ snapshots:
       crc-32: 1.2.2
       readable-stream: 4.8.0
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -6615,7 +6619,7 @@ snapshots:
 
   expo-server@58.0.6: {}
 
-  expo-status-bar@58.0.3(expo@58.0.23(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1):
+  expo-status-bar@58.0.5(expo@58.0.23(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1):
     dependencies:
       expo: 58.0.23(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       react: 19.3.1
@@ -7147,6 +7151,10 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
+  magic-string@1.4.5:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
   makeerror@1.0.12:
     dependencies:
       tmpl: 1.0.5
@@ -7220,7 +7228,7 @@ snapshots:
   metro-minify-terser@0.87.1:
     dependencies:
       flow-enums-runtime: 0.0.6
-      terser: 5.51.2
+      terser: 5.51.4
 
   metro-resolver@0.87.1:
     dependencies:
@@ -7363,26 +7371,26 @@ snapshots:
 
   mitt@3.0.1: {}
 
-  mobilecli@1.0.23:
+  mobilecli@1.0.25:
     optionalDependencies:
-      '@mobilenext/mobilecli-darwin-amd64': 1.0.23
-      '@mobilenext/mobilecli-darwin-arm64': 1.0.23
-      '@mobilenext/mobilecli-linux-amd64': 1.0.23
-      '@mobilenext/mobilecli-linux-arm64': 1.0.23
-      '@mobilenext/mobilecli-windows-amd64': 1.0.23
-      '@mobilenext/mobilecli-windows-arm64': 1.0.23
+      '@mobilenext/mobilecli-darwin-amd64': 1.0.25
+      '@mobilenext/mobilecli-darwin-arm64': 1.0.25
+      '@mobilenext/mobilecli-linux-amd64': 1.0.25
+      '@mobilenext/mobilecli-linux-arm64': 1.0.25
+      '@mobilenext/mobilecli-windows-amd64': 1.0.25
+      '@mobilenext/mobilecli-windows-arm64': 1.0.25
 
-  mobilewright@0.0.69(supports-color@8.1.1):
+  mobilewright@1.0.0(playwright@1.65.1)(supports-color@8.1.1):
     dependencies:
-      '@mobilewright/core': 0.0.69(supports-color@8.1.1)
-      '@mobilewright/driver-mobilecli': 0.0.69(supports-color@8.1.1)
-      '@mobilewright/driver-mobilenext': 0.0.69(supports-color@8.1.1)
-      '@mobilewright/inspector': 0.0.69(supports-color@8.1.1)
-      '@mobilewright/protocol': 0.0.69
+      '@mobilewright/core': 1.0.0(supports-color@8.1.1)
+      '@mobilewright/driver-mobilecli': 1.0.0(supports-color@8.1.1)
+      '@mobilewright/driver-mobilenext': 1.0.0(supports-color@8.1.1)
+      '@mobilewright/inspector': 1.0.0(supports-color@8.1.1)
+      '@mobilewright/protocol': 1.0.0
       commander: 15.0.0
       debug: 4.4.3(supports-color@8.1.1)
       open: 10.2.0
-      playwright: 1.63.0
+      playwright: 1.65.1
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
@@ -7433,7 +7441,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  node-forge@1.4.3: {}
+  node-forge@1.4.4: {}
 
   node-int64@0.4.0: {}
 
@@ -7565,11 +7573,11 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  playwright-core@1.63.0: {}
+  playwright-core@1.65.1: {}
 
-  playwright@1.63.0:
+  playwright@1.65.1:
     dependencies:
-      playwright-core: 1.63.0
+      playwright-core: 1.65.1
 
   plist@3.1.1:
     dependencies:
@@ -8117,7 +8125,7 @@ snapshots:
       ansi-escapes: 4.3.2
       supports-hyperlinks: 2.3.0
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -8132,7 +8140,7 @@ snapshots:
 
   throat@5.0.0: {}
 
-  tinybench@6.2.2: {}
+  tinybench@6.2.5: {}
 
   tinyexec@1.3.1: {}
 
@@ -8235,7 +8243,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1):
+  vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -8246,24 +8254,24 @@ snapshots:
       '@types/node': 26.6.6
       fsevents: 2.3.3
       jiti: 2.7.0
-      terser: 5.51.2
+      terser: 5.51.4
       yaml: 2.9.1
 
-  vitest@5.1.0(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)):
+  vitest@5.1.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.0(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.1(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.4.3
+      magic-string: 1.4.5
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
-      tinybench: 6.2.2
+      tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.6

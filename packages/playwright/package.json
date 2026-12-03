@@ -1,6 +1,6 @@
 {
 	"name": "@xwright/playwright",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "Official Playwright adapter for Xwright",
 	"license": "Apache-2.0",
 	"repository": {
@@ -23,7 +23,7 @@
 	],
 	"dependencies": {
 		"@xwright/core": "workspace:^",
-		"playwright": "1.63.0"
+		"playwright": "1.65.1"
 	},
 	"devDependencies": {
 		"xwright": "workspace:*"
