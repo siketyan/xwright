@@ -31,6 +31,6 @@
 	"dependencies": {
 		"@xwright/core": "workspace:^",
 		"@xwright/ui": "workspace:*",
-		"playwright": "1.65.1"
+		"playwright": "1.65.2"
 	}
 }
