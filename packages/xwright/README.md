@@ -21,10 +21,10 @@ const web = use("web");
 const phone = use("phone");
 
 test("signs in on the phone after signing up on the web", async () => {
-  await step("sign up on the web", async () => {
-    await web.page.goto("/signup");
-  });
-  await phone.screen.getByRole("button", { name: "Sign in" }).tap();
+	await step("sign up on the web", async () => {
+		await web.page.goto("/signup");
+	});
+	await phone.screen.getByRole("button", { name: "Sign in" }).tap();
 });
 ```
 

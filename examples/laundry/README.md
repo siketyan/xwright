@@ -2,11 +2,11 @@
 
 A coin laundry app tested across the web, a phone and a washer, which Xwright drives from a single test:
 
-| Device | Package | Role |
-| --- | --- | --- |
-| `web` | [`web`](./web) (Next.js) | The dashboard of the owner, and the server the app and the washers talk to |
-| `phone` | [`app`](./app) (React Native, Expo) | The app of the customer, to pay for a course and start a washer |
-| `washer` | [`fake-washer`](./fake-washer) | A fake washer, connected to the server like a real one |
+| Device   | Package                             | Role                                                                       |
+| -------- | ----------------------------------- | -------------------------------------------------------------------------- |
+| `web`    | [`web`](./web) (Next.js)            | The dashboard of the owner, and the server the app and the washers talk to |
+| `phone`  | [`app`](./app) (React Native, Expo) | The app of the customer, to pay for a course and start a washer            |
+| `washer` | [`fake-washer`](./fake-washer)      | A fake washer, connected to the server like a real one                     |
 
 The washer is not a real one but an adapter written with `defineAdapter`, as an adapter of a physical device would be.
 It connects to the server, takes the commands such as `start`, and reports its state. A test also acts as a person

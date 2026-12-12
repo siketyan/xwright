@@ -6,9 +6,9 @@ allowBuilds:
   edgedriver: false
   geckodriver: false
 minimumReleaseAgeExclude:
-  - '@mobilewright/core@1.0.0'
-  - '@mobilewright/driver-mobilecli@1.0.0'
-  - '@mobilewright/driver-mobilenext@1.0.0'
-  - '@mobilewright/inspector@1.0.0'
-  - '@mobilewright/protocol@1.0.0'
+  - "@mobilewright/core@1.0.0"
+  - "@mobilewright/driver-mobilecli@1.0.0"
+  - "@mobilewright/driver-mobilenext@1.0.0"
+  - "@mobilewright/inspector@1.0.0"
+  - "@mobilewright/protocol@1.0.0"
   - mobilewright@1.0.0

@@ -22,17 +22,21 @@ import { mobilewright } from "@xwright/mobilewright";
 import { defineConfig } from "xwright";
 
 export default defineConfig({
-  projects: [
-    {
-      name: "android",
-      devices: {
-        phone: {
-          adapter: mobilewright({ platform: "android", bundleId: "com.example.app", installApps: "app.apk" }),
-          trace: "retain-on-failure",
-        },
-      },
-    },
-  ],
+	projects: [
+		{
+			name: "android",
+			devices: {
+				phone: {
+					adapter: mobilewright({
+						platform: "android",
+						bundleId: "com.example.app",
+						installApps: "app.apk",
+					}),
+					trace: "retain-on-failure",
+				},
+			},
+		},
+	],
 });
 ```
 
@@ -42,16 +46,16 @@ import type { MobilewrightHandle } from "@xwright/mobilewright";
 import { test, use } from "xwright";
 
 declare module "xwright" {
-  interface Devices {
-    phone: MobilewrightHandle;
-  }
+	interface Devices {
+		phone: MobilewrightHandle;
+	}
 }
 
 const phone = use("phone");
 
 test("signs in", async () => {
-  await phone.screen.getByRole("button", { name: "Sign in" }).tap();
-  await phone.expect(phone.screen.getByText("Welcome")).toBeVisible();
+	await phone.screen.getByRole("button", { name: "Sign in" }).tap();
+	await phone.expect(phone.screen.getByText("Welcome")).toBeVisible();
 });
 ```
 
