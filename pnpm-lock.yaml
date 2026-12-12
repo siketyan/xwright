@@ -284,14 +284,14 @@ importers:
   packages/mobilewright:
     dependencies:
       '@mobilewright/driver-mobilecli':
-        specifier: 1.0.0
-        version: 1.0.0(supports-color@8.1.1)
+        specifier: 1.0.1
+        version: 1.0.1(supports-color@8.1.1)
       '@xwright/core':
         specifier: workspace:^
         version: link:../core
       mobilewright:
-        specifier: 1.0.0
-        version: 1.0.0(playwright@1.65.2)(supports-color@8.1.1)
+        specifier: 1.0.1
+        version: 1.0.1(playwright@1.65.2)(supports-color@8.1.1)
       playwright:
         specifier: 1.65.2
         version: 1.65.2
@@ -1279,54 +1279,54 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@mobilenext/mobilecli-darwin-amd64@1.0.25':
-    resolution: {integrity: sha512-zNMRi2DLJIs1IXmg8kwKpIsqqXEw039bIq5EJxvyKSs7Wp2K2dqBVogguOinkOXAmkTkJrhI9VMjpsNJwPzRMQ==}
+  '@mobilenext/mobilecli-darwin-amd64@1.0.26':
+    resolution: {integrity: sha512-jlf+GOrkl345d2uoLeeNebsJWRHseLGjVrFoW5S0uq2qlqg/dXs4o2jySc/g8IY8mua3H6QmtB0UnGKWJ2eegw==}
     cpu: [x64]
     os: [darwin]
 
-  '@mobilenext/mobilecli-darwin-arm64@1.0.25':
-    resolution: {integrity: sha512-np6PE5+b45zcgR54wwzRuWtZ7qDQ2b0V/MnHCNSxiLcTqiopPFd9dB4c+hq7iTr3Wr8bF7a3Gnazt4lw+FKM5Q==}
+  '@mobilenext/mobilecli-darwin-arm64@1.0.26':
+    resolution: {integrity: sha512-tvnc5LjLlwsVaaov0kEQAXa+8/M2Fqx0aQhw4AOVg3lbz7rlt2mkmEEEOZYRnkeHzzI+Zxj6O3G3a7iTkUZKdw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@mobilenext/mobilecli-linux-amd64@1.0.25':
-    resolution: {integrity: sha512-buRvqMAcap8rMLTq41hLOagcPAo3PnugwUSwX6YIsCyFOsBr0QCF6LslEbGNTBSxiI4agvK0H7HjfLVwt48CDQ==}
+  '@mobilenext/mobilecli-linux-amd64@1.0.26':
+    resolution: {integrity: sha512-V68lSjLllI5PsAPiyQOz8cacX0mg8x6k6vssEM+5Ektn/2CpqFrDD02p+bC6zE1Tzghq2ISloVXLu6RxAeofbA==}
     cpu: [x64]
     os: [linux, android]
 
-  '@mobilenext/mobilecli-linux-arm64@1.0.25':
-    resolution: {integrity: sha512-dUo9PCtUV+BG9+xR1iCPbeMH25Ler8KivDvjAN5lRjuaptZxPZx0T8nKsBIecHQBgyuDNkosDJb+mqt+wFxHxg==}
+  '@mobilenext/mobilecli-linux-arm64@1.0.26':
+    resolution: {integrity: sha512-1ziLh1dz8CV49MXMG/qvCoFNwAahRnpO+fXFMm+BhI7lSK1lR1R41Gi2YSD7909Kc/zSlkhwZD3MQcKIslqhfQ==}
     cpu: [arm64]
     os: [linux, android]
 
-  '@mobilenext/mobilecli-windows-amd64@1.0.25':
-    resolution: {integrity: sha512-VSiz6J2i8dDdiZZEMbhHGE9zw2q5LEBv2VX8RZ6+EMEGweUPLazP4Xge6+o3Wi/5c6r+UJt+AvJ+QK5c2eQjtQ==}
+  '@mobilenext/mobilecli-windows-amd64@1.0.26':
+    resolution: {integrity: sha512-cxPFlfMn18bTzaulzoUF7wwHMHfx/zjzRVwZbq0Goqs0Z9XmP23fr+xApLHGoDD/RP72mD1VPNkkonTsZXJKFw==}
     cpu: [x64]
     os: [win32]
 
-  '@mobilenext/mobilecli-windows-arm64@1.0.25':
-    resolution: {integrity: sha512-g6j/2Ab0DPA5tyCdg2PKWc+4zr+6pBVfQzU/O/JysH/TUflcF8Sn4TvFkP3c9AWmX8qBY0PR84Fchl4f1LmJ4A==}
+  '@mobilenext/mobilecli-windows-arm64@1.0.26':
+    resolution: {integrity: sha512-E3wZf2zAGqJuvms9Y0qY5lvDLNoavZKaKBibFAoGcs0VomdRumDhBDw86qpwLNQFCY+5AsUSgPE91Bzz2ey4Yg==}
     cpu: [arm64]
     os: [win32]
 
-  '@mobilewright/core@1.0.0':
-    resolution: {integrity: sha512-o/zkpMWm2X2ZDdffu49cE4MKpEUyMaKKL0XMzd/WowdkM3Dhf7H7q379NuEuZVsOba0cWDHmNx18m5XZaeHMAA==}
+  '@mobilewright/core@1.0.1':
+    resolution: {integrity: sha512-xSzxT2iAkC9ixIqQgPsuJIWjkt2xhSnX9zIDjVB76fxGqy61DkZvf/jqIyx8SMLybdyeItFCBM0VxFGWYAwYfA==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/driver-mobilecli@1.0.0':
-    resolution: {integrity: sha512-zjvy/7CT0rT8UkSJ/xgp2l/gM4fxH8PAj5wbx8vfmY17hYfWYRqXyBGoMdFkLE/K3QAytmoeIEK5oPYU1VAAiA==}
+  '@mobilewright/driver-mobilecli@1.0.1':
+    resolution: {integrity: sha512-ylAGQF8ByWh+irb77NRJ9aPDJLH003ZjFGolwHzGoCkAcYEFCfr+zekdYAV7SKXm1eEhm/WqFSdrjLFndAUDZA==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/driver-mobilenext@1.0.0':
-    resolution: {integrity: sha512-HkOh0FoYo2ibHdOXhDiEXY/FR7dT0rg87Y46/AMO/MTLUTZ2+/YcwfRqqd3ZvqMZ4yZPXOj2/hwt/o25QjQ8zw==}
+  '@mobilewright/driver-mobilenext@1.0.1':
+    resolution: {integrity: sha512-lLsGzucW1HFFdowoV848OEmBv9TcRS2XqB3+bwnPMVm0AcfUoiWnGr2z16YHZMOAdnR8PkwNN8t6K+v2iQ/goQ==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/inspector@1.0.0':
-    resolution: {integrity: sha512-BXdN0mnlHt3qyGRQYTXmk6zGLsQCcG4aRLEd2S6dXKwUi9Gb8B719AVwdOzg1uA0tU2sAWJwnKpBE0rB8l2Qbw==}
+  '@mobilewright/inspector@1.0.1':
+    resolution: {integrity: sha512-duoAPQNfkq2Y+9/WjLR+KV5N/ewJdqJTZHceSM88wvVsGsihuvq9GRnrl7On9WDmSNTwkWTbM1fcAZTaqG/sTQ==}
     engines: {node: '>=22.12.0'}
 
-  '@mobilewright/protocol@1.0.0':
-    resolution: {integrity: sha512-haCrrVWOCpZvJYQZDexm++CV4NcqyMYMXTfk0bA7E2+6sgnJ0jFsHCZPPjE6ypFnqM5NeypLPl7CTffXMQw4rA==}
+  '@mobilewright/protocol@1.0.1':
+    resolution: {integrity: sha512-LqvB0znuklNPvI6BKsQZf+DhzZCvLGk90FQhbY1AF41rKrF/ieJNPyF0J+Wq6q7hgAb3Cb86tvyqUeDZGykNGQ==}
     engines: {node: '>=22.12.0'}
 
   '@napi-rs/wasm-runtime@1.2.6':
@@ -3212,12 +3212,12 @@ packages:
   mitt@3.0.1:
     resolution: {integrity: sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==}
 
-  mobilecli@1.0.25:
-    resolution: {integrity: sha512-RvfTHOiuKCjnG94Lu7h9tJQ64ms0dqM2O2zfdVLp4klY65VJfERHAGSwK9FrbgsR1sBBsqCc98MieUzbXBDY4A==}
+  mobilecli@1.0.26:
+    resolution: {integrity: sha512-aqfM56JmfQcaEFCS3EoTrmMZHNJaLkmujIR/1ypaQ/jnpGttBLC/Sa0DVyqZnvI/LK6B6QOQm5WFDebr6exVWw==}
     hasBin: true
 
-  mobilewright@1.0.0:
-    resolution: {integrity: sha512-l8RQJtrdmrqwMzvfV+2m/pCpvTl2mmPYpvuNtsYRXLDjaA/4VHKYTxC1xAJWo+hlJ9vllHdKKscqSJJrEc2Qtg==}
+  mobilewright@1.0.1:
+    resolution: {integrity: sha512-Q74tQieFbujMMpZaVPhg1snlMAhAbItjoKMX+JDwDwcp7l8n5z2SBosNf14jyK8VjzYp7Q8AWTXJUiXkSrXPBA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
@@ -5396,45 +5396,45 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mobilenext/mobilecli-darwin-amd64@1.0.25':
+  '@mobilenext/mobilecli-darwin-amd64@1.0.26':
     optional: true
 
-  '@mobilenext/mobilecli-darwin-arm64@1.0.25':
+  '@mobilenext/mobilecli-darwin-arm64@1.0.26':
     optional: true
 
-  '@mobilenext/mobilecli-linux-amd64@1.0.25':
+  '@mobilenext/mobilecli-linux-amd64@1.0.26':
     optional: true
 
-  '@mobilenext/mobilecli-linux-arm64@1.0.25':
+  '@mobilenext/mobilecli-linux-arm64@1.0.26':
     optional: true
 
-  '@mobilenext/mobilecli-windows-amd64@1.0.25':
+  '@mobilenext/mobilecli-windows-amd64@1.0.26':
     optional: true
 
-  '@mobilenext/mobilecli-windows-arm64@1.0.25':
+  '@mobilenext/mobilecli-windows-arm64@1.0.26':
     optional: true
 
-  '@mobilewright/core@1.0.0(supports-color@8.1.1)':
+  '@mobilewright/core@1.0.1(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/protocol': 1.0.0
+      '@mobilewright/protocol': 1.0.1
       debug: 4.4.3(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@mobilewright/driver-mobilecli@1.0.0(supports-color@8.1.1)':
+  '@mobilewright/driver-mobilecli@1.0.1(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/protocol': 1.0.0
+      '@mobilewright/protocol': 1.0.1
       debug: 4.4.3(supports-color@8.1.1)
-      mobilecli: 1.0.25
+      mobilecli: 1.0.26
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@mobilewright/driver-mobilenext@1.0.0(supports-color@8.1.1)':
+  '@mobilewright/driver-mobilenext@1.0.1(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/protocol': 1.0.0
+      '@mobilewright/protocol': 1.0.1
       debug: 4.4.3(supports-color@8.1.1)
       ws: 8.22.0
     transitivePeerDependencies:
@@ -5442,16 +5442,16 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@mobilewright/inspector@1.0.0(supports-color@8.1.1)':
+  '@mobilewright/inspector@1.0.1(supports-color@8.1.1)':
     dependencies:
-      '@mobilewright/core': 1.0.0(supports-color@8.1.1)
-      '@mobilewright/protocol': 1.0.0
+      '@mobilewright/core': 1.0.1(supports-color@8.1.1)
+      '@mobilewright/protocol': 1.0.1
       express: 5.3.0(supports-color@8.1.1)
       open: 10.2.0
     transitivePeerDependencies:
       - supports-color
 
-  '@mobilewright/protocol@1.0.0': {}
+  '@mobilewright/protocol@1.0.1': {}
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:
@@ -7310,22 +7310,22 @@ snapshots:
 
   mitt@3.0.1: {}
 
-  mobilecli@1.0.25:
+  mobilecli@1.0.26:
     optionalDependencies:
-      '@mobilenext/mobilecli-darwin-amd64': 1.0.25
-      '@mobilenext/mobilecli-darwin-arm64': 1.0.25
-      '@mobilenext/mobilecli-linux-amd64': 1.0.25
-      '@mobilenext/mobilecli-linux-arm64': 1.0.25
-      '@mobilenext/mobilecli-windows-amd64': 1.0.25
-      '@mobilenext/mobilecli-windows-arm64': 1.0.25
+      '@mobilenext/mobilecli-darwin-amd64': 1.0.26
+      '@mobilenext/mobilecli-darwin-arm64': 1.0.26
+      '@mobilenext/mobilecli-linux-amd64': 1.0.26
+      '@mobilenext/mobilecli-linux-arm64': 1.0.26
+      '@mobilenext/mobilecli-windows-amd64': 1.0.26
+      '@mobilenext/mobilecli-windows-arm64': 1.0.26
 
-  mobilewright@1.0.0(playwright@1.65.2)(supports-color@8.1.1):
+  mobilewright@1.0.1(playwright@1.65.2)(supports-color@8.1.1):
     dependencies:
-      '@mobilewright/core': 1.0.0(supports-color@8.1.1)
-      '@mobilewright/driver-mobilecli': 1.0.0(supports-color@8.1.1)
-      '@mobilewright/driver-mobilenext': 1.0.0(supports-color@8.1.1)
-      '@mobilewright/inspector': 1.0.0(supports-color@8.1.1)
-      '@mobilewright/protocol': 1.0.0
+      '@mobilewright/core': 1.0.1(supports-color@8.1.1)
+      '@mobilewright/driver-mobilecli': 1.0.1(supports-color@8.1.1)
+      '@mobilewright/driver-mobilenext': 1.0.1(supports-color@8.1.1)
+      '@mobilewright/inspector': 1.0.1(supports-color@8.1.1)
+      '@mobilewright/protocol': 1.0.1
       commander: 15.0.0
       debug: 4.4.3(supports-color@8.1.1)
       open: 10.2.0
